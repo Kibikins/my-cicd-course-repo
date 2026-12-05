@@ -46,6 +46,6 @@ Automatically updates the staging environment whenever new features are merged i
 ---
 
 ## How This Workflow Supports CI/CD
-
 This pipeline supports CI/CD by enabling fast and reliable automated testing. This help developers build quality into the software product. Automated testing creates a fast feedback loop. It also helps developers catch issues early and fix them before they become bigger issues. When the tests are passed then the developer will be confident that the code will run successfully after deployment. 
+
 ---
